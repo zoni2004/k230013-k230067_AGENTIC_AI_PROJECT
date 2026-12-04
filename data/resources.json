@@ -1,0 +1,122 @@
+{
+  "_note": "Study links and preparation tips per topic, written for this project. Wikipedia links were checked on 2026-12-04; the Khan Academy, BBC Bitesize and YouTube links are searches, so they keep working when pages move. Preparation tips need teacher review, like the lesson notes.",
+  "topics": {
+    "integers": {
+      "wiki": "https://en.wikipedia.org/wiki/Integer",
+      "search": "integers negative numbers",
+      "bring": {"en": "Notebook, pencil and a number line you can draw.", "ur": "کاپی، پنسل، اور ایک عددی خط جو آپ بنا سکیں۔"},
+      "prepare": {
+        "en": ["Draw a number line from -10 to 10 and mark zero.", "Remind yourself what 'opposite' numbers are, e.g. 3 and -3.", "Think of real examples: temperature below zero, money owed."],
+        "ur": ["-10 سے 10 تک عددی خط بنائیں اور صفر پر نشان لگائیں۔", "یاد کریں کہ مخالف اعداد کیا ہوتے ہیں، جیسے 3 اور -3۔", "روزمرہ مثالیں سوچیں: صفر سے کم درجہ حرارت، ادھار رقم۔"]
+      }
+    },
+    "linear_eq": {
+      "wiki": "https://en.wikipedia.org/wiki/Linear_equation",
+      "search": "solving linear equations one variable",
+      "bring": {"en": "Notebook and pencil; write every step on its own line.", "ur": "کاپی اور پنسل؛ ہر قدم الگ سطر پر لکھیں۔"},
+      "prepare": {
+        "en": ["Practise adding and subtracting negative numbers.", "Remember: whatever you do to one side of '=' you do to the other.", "Check each answer by putting it back into the equation."],
+        "ur": ["منفی اعداد کی جمع اور تفریق کی مشق کریں۔", "یاد رکھیں: '=' کے ایک طرف جو کریں وہی دوسری طرف بھی کریں۔", "ہر جواب کو مساوات میں واپس رکھ کر جانچیں۔"]
+      }
+    },
+    "photosynthesis": {
+      "wiki": "https://en.wikipedia.org/wiki/Photosynthesis",
+      "search": "photosynthesis",
+      "bring": {"en": "Notebook; a leaf or plant to look at helps.", "ur": "کاپی؛ دیکھنے کے لیے کوئی پتا یا پودا مددگار ہوگا۔"},
+      "prepare": {
+        "en": ["Learn the words: chlorophyll, carbon dioxide, glucose, oxygen.", "Write the word equation from memory before the lesson.", "Think about why plants kept in the dark turn yellow."],
+        "ur": ["یہ الفاظ سیکھیں: کلوروفل، کاربن ڈائی آکسائیڈ، گلوکوز، آکسیجن۔", "سبق سے پہلے لفظی مساوات یاد سے لکھنے کی کوشش کریں۔", "سوچیں کہ اندھیرے میں رکھے پودے پیلے کیوں ہو جاتے ہیں۔"]
+      }
+    },
+    "newton": {
+      "wiki": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+      "search": "Newton's laws of motion",
+      "bring": {"en": "Notebook and a calculator for F = ma questions.", "ur": "کاپی اور F = ma کے سوالوں کے لیے کیلکولیٹر۔"},
+      "prepare": {
+        "en": ["Revise the units: newton (N), kilogram (kg), metres per second squared.", "Think of examples of push and pull forces at home.", "Remember: mass is not the same as weight."],
+        "ur": ["اکائیاں دہرائیں: نیوٹن (N)، کلوگرام (kg)، میٹر فی سیکنڈ مربع۔", "گھر میں دھکیلنے اور کھینچنے والی قوتوں کی مثالیں سوچیں۔", "یاد رکھیں: کمیت اور وزن ایک چیز نہیں۔"]
+      }
+    },
+    "fractions_decimals": {
+      "wiki": "https://en.wikipedia.org/wiki/Fraction",
+      "search": "fractions and decimals",
+      "bring": {"en": "Notebook and pencil; no calculator, so you practise by hand.", "ur": "کاپی اور پنسل؛ کیلکولیٹر نہیں، تاکہ ہاتھ سے مشق ہو۔"},
+      "prepare": {
+        "en": ["Revise times tables up to 10: you need them for common denominators.", "Practise simplifying fractions like 6/8 and 10/15.", "Remember that 0.5 = 1/2 and 0.25 = 1/4."],
+        "ur": ["10 تک پہاڑے دہرائیں: مشترک نسب نما کے لیے ضروری ہیں۔", "6/8 اور 10/15 جیسی کسریں مختصر کرنے کی مشق کریں۔", "یاد رکھیں 0.5 = 1/2 اور 0.25 = 1/4۔"]
+      }
+    },
+    "ratio_proportion": {
+      "wiki": "https://en.wikipedia.org/wiki/Ratio",
+      "search": "ratio and proportion",
+      "bring": {"en": "Notebook and pencil.", "ur": "کاپی اور پنسل۔"},
+      "prepare": {
+        "en": ["Practise simplifying fractions: a ratio simplifies the same way.", "Remember that units must match before comparing (e.g. cm with cm).", "Look for ratios around you: recipes, maps, prices per kilogram."],
+        "ur": ["کسریں مختصر کرنے کی مشق کریں: نسبت بھی اسی طرح مختصر ہوتی ہے۔", "یاد رکھیں موازنے سے پہلے اکائیاں ایک جیسی ہوں (مثلاً سینٹی میٹر سے سینٹی میٹر)۔", "اپنے اردگرد نسبتیں ڈھونڈیں: ترکیبیں، نقشے، فی کلو قیمت۔"]
+      }
+    },
+    "algebraic_expr": {
+      "wiki": "https://en.wikipedia.org/wiki/Algebraic_expression",
+      "search": "algebraic expressions like terms",
+      "bring": {"en": "Notebook and pencil.", "ur": "کاپی اور پنسل۔"},
+      "prepare": {
+        "en": ["Revise rules for multiplying negative numbers.", "Learn the words: term, coefficient, variable, like terms.", "Remember that 3x means 3 times x."],
+        "ur": ["منفی اعداد کی ضرب کے اصول دہرائیں۔", "یہ الفاظ سیکھیں: رکن، عددی سر، متغیر، ہم جنس ارکان۔", "یاد رکھیں 3x کا مطلب ہے 3 ضرب x۔"]
+      }
+    },
+    "quadratic_eq": {
+      "wiki": "https://en.wikipedia.org/wiki/Quadratic_equation",
+      "search": "solving quadratic equations factorisation",
+      "bring": {"en": "Notebook and a calculator for the quadratic formula.", "ur": "کاپی اور دو درجی فارمولے کے لیے کیلکولیٹر۔"},
+      "prepare": {
+        "en": ["Revise expanding brackets like (x + 2)(x + 3).", "Practise finding two numbers that multiply to c and add to b.", "Remember that a quadratic can have two answers."],
+        "ur": ["(x + 2)(x + 3) جیسی قوسین کھولنا دہرائیں۔", "ایسے دو اعداد ڈھونڈنے کی مشق کریں جن کا حاصل ضرب c اور مجموعہ b ہو۔", "یاد رکھیں دو درجی مساوات کے دو جواب ہو سکتے ہیں۔"]
+      }
+    },
+    "trig_basics": {
+      "wiki": "https://en.wikipedia.org/wiki/Trigonometry",
+      "search": "sine cosine tangent right triangle",
+      "bring": {"en": "Notebook, ruler and a scientific calculator set to degrees.", "ur": "کاپی، فٹا، اور ڈگری موڈ پر سائنسی کیلکولیٹر۔"},
+      "prepare": {
+        "en": ["Revise ratios and the Pythagorean theorem.", "Learn which side is the hypotenuse, opposite and adjacent.", "Check your calculator is in degree (D) mode."],
+        "ur": ["نسبت اور فیثاغورث کا مسئلہ دہرائیں۔", "سیکھیں کہ وتر، مقابل اور متصل ضلع کون سے ہیں۔", "دیکھ لیں کہ کیلکولیٹر ڈگری (D) موڈ میں ہے۔"]
+      }
+    },
+    "cells": {
+      "wiki": "https://en.wikipedia.org/wiki/Cell_(biology)",
+      "search": "plant and animal cells",
+      "bring": {"en": "Notebook and coloured pencils to draw a labelled cell.", "ur": "کاپی اور رنگین پنسلیں تاکہ لیبل والا خلیہ بنا سکیں۔"},
+      "prepare": {
+        "en": ["Learn the parts: nucleus, cell membrane, cytoplasm, cell wall, chloroplast.", "Draw a plant cell and an animal cell side by side.", "Note which parts only plant cells have."],
+        "ur": ["حصے سیکھیں: مرکزہ، خلوی جھلی، سائٹوپلازم، خلوی دیوار، کلوروپلاسٹ۔", "پودے اور جانور کا خلیہ ساتھ ساتھ بنائیں۔", "نوٹ کریں کون سے حصے صرف پودوں کے خلیوں میں ہوتے ہیں۔"]
+      }
+    },
+    "force_pressure": {
+      "wiki": "https://en.wikipedia.org/wiki/Pressure",
+      "search": "force and pressure",
+      "bring": {"en": "Notebook and a calculator.", "ur": "کاپی اور کیلکولیٹر۔"},
+      "prepare": {
+        "en": ["Revise area: length × width, in square metres.", "Remember the formula: pressure = force ÷ area.", "Think why a sharp knife cuts better than a blunt one."],
+        "ur": ["رقبہ دہرائیں: لمبائی × چوڑائی، مربع میٹر میں۔", "فارمولا یاد رکھیں: دباؤ = قوت ÷ رقبہ۔", "سوچیں تیز چھری کند چھری سے بہتر کیوں کاٹتی ہے۔"]
+      }
+    },
+    "atomic_structure": {
+      "wiki": "https://en.wikipedia.org/wiki/Atom",
+      "search": "structure of an atom protons neutrons electrons",
+      "bring": {"en": "Notebook and pencil to draw shells.", "ur": "کاپی اور پنسل تاکہ مدار بنا سکیں۔"},
+      "prepare": {
+        "en": ["Learn the three particles and their charges: proton +, electron −, neutron 0.", "Know what atomic number and mass number mean.", "Practise drawing electrons in shells of 2, 8, 8."],
+        "ur": ["تین ذرات اور ان کے چارج سیکھیں: پروٹون +، الیکٹرون −، نیوٹرون 0۔", "جانیں جوہری عدد اور کمیتی عدد کا کیا مطلب ہے۔", "مداروں میں 2، 8، 8 الیکٹرون بنانے کی مشق کریں۔"]
+      }
+    },
+    "electricity": {
+      "wiki": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+      "search": "electric current Ohm's law",
+      "bring": {"en": "Notebook and a calculator.", "ur": "کاپی اور کیلکولیٹر۔"},
+      "prepare": {
+        "en": ["Learn the units: volt (V), ampere (A), ohm (Ω).", "Remember Ohm's law: V = I × R, and rearrange it for I and R.", "Draw a simple circuit with a cell, a bulb and a switch."],
+        "ur": ["اکائیاں سیکھیں: وولٹ (V)، ایمپیئر (A)، اوہم (Ω)۔", "اوہم کا قانون یاد رکھیں: V = I × R، اور اسے I اور R کے لیے بدلنا سیکھیں۔", "سیل، بلب اور سوئچ والا سادہ سرکٹ بنائیں۔"]
+      }
+    }
+  }
+}

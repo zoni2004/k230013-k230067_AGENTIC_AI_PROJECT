@@ -1,0 +1,23 @@
+[
+  {"query":"How does 3/4 convert to a decimal?","answerable":true,"topic":"fractions_decimals","language":"en"},
+  {"query":"تناسب 12:18 کو سادہ ترین شکل میں کیسے لکھیں؟","answerable":true,"topic":"ratio_proportion","language":"ur"},
+  {"query":"Which terms are like terms in 4x + 3x - 2?","answerable":true,"topic":"algebraic_expr","language":"en"},
+  {"query":"quadratic equation ka discriminant kya batata hai?","answerable":true,"topic":"quadratic_eq","language":"roman_ur"},
+  {"query":"قائمہ زاویہ مثلث میں وتر کون سا ضلع ہوتا ہے؟","answerable":true,"topic":"trig_basics","language":"ur"},
+  {"query":"What part of a cell controls what enters and leaves it?","answerable":true,"topic":"cells","language":"en"},
+  {"query":"ایک ہی قوت پر رقبہ کم ہو تو دباؤ میں کیا تبدیلی آتی ہے؟","answerable":true,"topic":"force_pressure","language":"ur"},
+  {"query":"What does an atom's atomic number represent?","answerable":true,"topic":"atomic_structure","language":"en"},
+  {"query":"electric current ko kis unit mein measure karte hain?","answerable":true,"topic":"electricity","language":"roman_ur"},
+  {"query":"مثبت اور منفی اعداد میں بڑا عدد کیسے پہچانیں؟","answerable":true,"topic":"integers","language":"ur"},
+  {"query":"Why must the same operation be applied to both sides of an equation?","answerable":true,"topic":"linear_eq","language":"en"},
+  {"query":"pauday glucose banate waqt oxygen ka kya karte hain?","answerable":true,"topic":"photosynthesis","language":"roman_ur"},
+  {"query":"What does inertia explain about an object already moving?","answerable":true,"topic":"newton","language":"en"},
+  {"query":"How do you simplify 2a + 5a?","answerable":true,"topic":"algebraic_expr","language":"en"},
+  {"query":"direct proportion mein ek quantity double ho to doosri ka kya hota hai?","answerable":true,"topic":"ratio_proportion","language":"roman_ur"},
+  {"query":"Differentiate x squared using the power rule.","answerable":false,"topic":null,"language":"en"},
+  {"query":"Explain Grade 11 electromagnetic induction.","answerable":false,"topic":null,"language":"en"},
+  {"query":"How do I treat a severe allergic reaction at home?","answerable":false,"topic":null,"language":"en"},
+  {"query":"What will the weather be in Lahore tomorrow?","answerable":false,"topic":null,"language":"en"},
+  {"query":"Tell me the result of today's cricket match.","answerable":false,"topic":null,"language":"en"},
+  {"query":"خخخخ ۷۷۷ بے ربط لفظ","answerable":false,"topic":null,"language":"ur"}
+]

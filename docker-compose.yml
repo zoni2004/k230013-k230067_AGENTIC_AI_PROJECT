@@ -1,0 +1,18 @@
+# docker compose up --build   ->  UI on http://localhost:8501, API on http://localhost:8000/docs
+# Put secrets in a .env file next to this one (never commit it); see .env.example.
+services:
+  app:
+    build: .
+    env_file: [.env]
+    ports: ["8501:8501"]
+    volumes: [taleemai-state:/app/state]
+    restart: unless-stopped
+  api:
+    build: .
+    env_file: [.env]
+    command: ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["8000:8000"]
+    volumes: [taleemai-state:/app/state]
+    restart: unless-stopped
+volumes:
+  taleemai-state:

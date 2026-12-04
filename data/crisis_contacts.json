@@ -1,0 +1,14 @@
+{
+  "contacts": [
+    {
+      "label": "Local emergency or crisis support",
+      "contact": "REPLACE_WITH_VERIFIED_LOCAL_CONTACT",
+      "verified": false
+    },
+    {
+      "label": "School safeguarding lead",
+      "contact": "REPLACE_WITH_VERIFIED_SCHOOL_CONTACT",
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.env
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# Scanned textbooks (personal copies, local demo only) and the index built from them
+data/sources/*.pdf
+data/chroma/
+data/faiss/

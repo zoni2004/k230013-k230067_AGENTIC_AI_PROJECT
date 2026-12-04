@@ -1,0 +1,1909 @@
+{
+  "source": "TaleemAI curriculum v2: original, topic-aligned explanatory notes (Grades 6-10, Mathematics and Science) written for this project and aligned to the Single National Curriculum topic structure. Not extracted from copyrighted textbooks. Needs teacher review before any classroom use.",
+  "topics": {
+    "integers": {
+      "subject": "Mathematics",
+      "grade": 6,
+      "name": {
+        "en": "Integers and Operations",
+        "ur": "صحیح اعداد اور ان کے عمل"
+      },
+      "prereq": null
+    },
+    "linear_eq": {
+      "subject": "Mathematics",
+      "grade": 7,
+      "name": {
+        "en": "Linear Equations in One Variable",
+        "ur": "ایک متغیر والی خطی مساوات"
+      },
+      "prereq": "integers"
+    },
+    "photosynthesis": {
+      "subject": "Science",
+      "grade": 7,
+      "name": {
+        "en": "Photosynthesis",
+        "ur": "ضیائی تالیف"
+      },
+      "prereq": null
+    },
+    "newton": {
+      "subject": "Science",
+      "grade": 9,
+      "name": {
+        "en": "Newton's Laws of Motion",
+        "ur": "نیوٹن کے قوانینِ حرکت"
+      },
+      "prereq": null
+    },
+    "fractions_decimals": {
+      "subject": "Mathematics",
+      "grade": 7,
+      "name": {
+        "en": "Fractions and Decimals",
+        "ur": "کسریں اور اعشاریے"
+      },
+      "prereq": "integers"
+    },
+    "ratio_proportion": {
+      "subject": "Mathematics",
+      "grade": 6,
+      "name": {
+        "en": "Ratio and Proportion",
+        "ur": "تناسب اور ہم نسبتی"
+      },
+      "prereq": null
+    },
+    "algebraic_expr": {
+      "subject": "Mathematics",
+      "grade": 7,
+      "name": {
+        "en": "Algebraic Expressions and Identities",
+        "ur": "الجبری عبارتیں اور مماثلتیں"
+      },
+      "prereq": "integers"
+    },
+    "quadratic_eq": {
+      "subject": "Mathematics",
+      "grade": 10,
+      "name": {
+        "en": "Quadratic Equations",
+        "ur": "دو درجی مساواتیں"
+      },
+      "prereq": "algebraic_expr"
+    },
+    "trig_basics": {
+      "subject": "Mathematics",
+      "grade": 10,
+      "name": {
+        "en": "Introduction to Trigonometry",
+        "ur": "مثلثیات کا تعارف"
+      },
+      "prereq": "ratio_proportion"
+    },
+    "cells": {
+      "subject": "Science",
+      "grade": 6,
+      "name": {
+        "en": "Cells: The Unit of Life",
+        "ur": "خلیہ: زندگی کی بنیادی اکائی"
+      },
+      "prereq": null
+    },
+    "force_pressure": {
+      "subject": "Science",
+      "grade": 8,
+      "name": {
+        "en": "Force and Pressure",
+        "ur": "قوت اور دباؤ"
+      },
+      "prereq": null
+    },
+    "atomic_structure": {
+      "subject": "Science",
+      "grade": 9,
+      "name": {
+        "en": "Atomic Structure",
+        "ur": "ایٹم کی ساخت"
+      },
+      "prereq": null
+    },
+    "electricity": {
+      "subject": "Science",
+      "grade": 10,
+      "name": {
+        "en": "Electric Current and Ohm's Law",
+        "ur": "برقی رو اور اوہم کا قانون"
+      },
+      "prereq": null
+    }
+  },
+  "lessons": [
+    {
+      "id": "L-int-1",
+      "topic": "integers",
+      "subject": "Mathematics",
+      "keywords": "integer negative positive number line subtract add double negative",
+      "text_en": "Integers are whole numbers that can be positive, negative or zero. On a number line, numbers to the right are greater. Adding a negative number moves you left; subtracting a negative number is the same as adding its positive. Example: 7 - (-2) = 7 + 2 = 9.",
+      "text_ur": "صحیح اعداد مثبت، منفی یا صفر ہو سکتے ہیں۔ عددی خط پر دائیں طرف کے اعداد بڑے ہوتے ہیں۔ منفی عدد جمع کرنے سے ہم بائیں طرف جاتے ہیں، اور منفی عدد کو منفی کرنا اس کے مثبت کو جمع کرنے کے برابر ہے۔ مثال: 7 − (−2) = 7 + 2 = 9۔",
+      "grade": 6
+    },
+    {
+      "id": "L-int-2",
+      "topic": "integers",
+      "subject": "Mathematics",
+      "keywords": "integer multiplication sign rules product negative positive",
+      "text_en": "Rules for multiplication: positive x positive = positive, negative x negative = positive, and positive x negative = negative. Example: (-5) x (-2) = 10 but (-5) x 2 = -10.",
+      "text_ur": "ضرب کے اصول: مثبت × مثبت = مثبت، منفی × منفی = مثبت، اور مثبت × منفی = منفی۔ مثال: (−5) × (−2) = 10 لیکن (−5) × 2 = −10۔",
+      "grade": 6
+    },
+    {
+      "id": "L-lin-1",
+      "topic": "linear_eq",
+      "subject": "Mathematics",
+      "keywords": "linear equation variable solve balance inverse operation",
+      "text_en": "A linear equation in one variable has the form ax + b = c. To solve it, do the same operation on both sides so the equation stays balanced. Use inverse operations: undo addition with subtraction, and undo multiplication with division. Example: x + 4 = 10, subtract 4 from both sides, so x = 6.",
+      "text_ur": "ایک متغیر والی خطی مساوات کی شکل ax + b = c ہوتی ہے۔ اسے حل کرنے کے لیے دونوں طرف ایک ہی عمل کریں تاکہ مساوات متوازن رہے۔ الٹے عمل استعمال کریں: جمع کو منفی سے اور ضرب کو تقسیم سے ختم کریں۔ مثال: x + 4 = 10 میں دونوں طرف سے 4 منفی کریں تو x = 6۔",
+      "grade": 7
+    },
+    {
+      "id": "L-lin-2",
+      "topic": "linear_eq",
+      "subject": "Mathematics",
+      "keywords": "linear equation two steps coefficient negative check substitute",
+      "text_en": "For 2x + 3 = 11, first subtract 3 from both sides to get 2x = 8, then divide both sides by 2 to get x = 4. Always check by substituting: 2(4) + 3 = 11. When the coefficient is negative, divide by the negative number: -5x = 15 gives x = -3.",
+      "text_ur": "2x + 3 = 11 میں پہلے دونوں طرف سے 3 منفی کریں تو 2x = 8 ملتا ہے، پھر دونوں طرف 2 سے تقسیم کریں تو x = 4۔ جواب کو ہمیشہ رکھ کر جانچیں: 2(4) + 3 = 11۔ اگر عددی سر (کوایفیشنٹ) منفی ہو تو منفی عدد سے ہی تقسیم کریں: −5x = 15 سے x = −3 ملتا ہے۔",
+      "grade": 7
+    },
+    {
+      "id": "L-pho-1",
+      "topic": "photosynthesis",
+      "subject": "Science",
+      "keywords": "photosynthesis plants food chloroplast chlorophyll sunlight glucose oxygen carbon dioxide",
+      "text_en": "Photosynthesis is the process by which green plants make their own food. Chloroplasts containing chlorophyll absorb sunlight. The plant uses carbon dioxide from the air and water from the soil to make glucose, and releases oxygen.",
+      "text_ur": "ضیائی تالیف وہ عمل ہے جس میں سبز پودے اپنی غذا خود بناتے ہیں۔ کلوروفل رکھنے والے کلوروپلاسٹ سورج کی روشنی جذب کرتے ہیں۔ پودا ہوا سے کاربن ڈائی آکسائیڈ اور مٹی سے پانی لے کر گلوکوز بناتا ہے اور آکسیجن خارج کرتا ہے۔",
+      "grade": 7
+    },
+    {
+      "id": "L-pho-2",
+      "topic": "photosynthesis",
+      "subject": "Science",
+      "keywords": "photosynthesis equation leaves stomata respiration reactants products",
+      "text_en": "The word equation is: carbon dioxide + water, in the presence of sunlight and chlorophyll, gives glucose + oxygen. Leaves are the main site of photosynthesis. Stomata let carbon dioxide in and oxygen out. Plants also respire at all times, but in daylight photosynthesis is faster.",
+      "text_ur": "الفاظ میں مساوات یہ ہے: کاربن ڈائی آکسائیڈ + پانی، سورج کی روشنی اور کلوروفل کی موجودگی میں، گلوکوز + آکسیجن دیتے ہیں۔ ضیائی تالیف کا بنیادی مقام پتے ہیں۔ روزنے (سٹومیٹا) کاربن ڈائی آکسائیڈ اندر اور آکسیجن باہر جانے دیتے ہیں۔ پودے ہر وقت تنفس بھی کرتے ہیں، مگر دن کی روشنی میں ضیائی تالیف زیادہ تیز ہوتی ہے۔",
+      "grade": 7
+    },
+    {
+      "id": "L-new-1",
+      "topic": "newton",
+      "subject": "Science",
+      "keywords": "newton first law inertia balanced unbalanced force rest constant velocity motion",
+      "text_en": "Newton's first law: an object stays at rest or keeps moving at constant velocity unless an unbalanced force acts on it. This property is called inertia. Heavier objects have more inertia. Example: passengers lurch forward when a bus brakes suddenly.",
+      "text_ur": "نیوٹن کا پہلا قانون: کوئی جسم ساکن رہتا ہے یا یکساں رفتار سے حرکت جاری رکھتا ہے جب تک اس پر غیر متوازن قوت عمل نہ کرے۔ اس خاصیت کو جمود (انرشیا) کہتے ہیں۔ بھاری اجسام میں جمود زیادہ ہوتا ہے۔ مثال: بس اچانک رکے تو مسافر آگے کی طرف جھک جاتے ہیں۔",
+      "grade": 9
+    },
+    {
+      "id": "L-new-2",
+      "topic": "newton",
+      "subject": "Science",
+      "keywords": "newton second third law force mass acceleration F=ma action reaction",
+      "text_en": "Newton's second law: force equals mass times acceleration, F = ma. Force is measured in newtons (N). A 2 kg object accelerated at 3 m/s2 needs F = 2 x 3 = 6 N. Newton's third law: for every action there is an equal and opposite reaction, and these forces act on different objects.",
+      "text_ur": "نیوٹن کا دوسرا قانون: قوت کمیت اور اسراع کے حاصل ضرب کے برابر ہوتی ہے، F = ma۔ قوت کو نیوٹن (N) میں ناپا جاتا ہے۔ 2 کلوگرام کے جسم کو 3 میٹر فی سیکنڈ² اسراع دینے کے لیے F = 2 × 3 = 6 N درکار ہے۔ تیسرا قانون: ہر عمل کا برابر اور مخالف ردِعمل ہوتا ہے، اور یہ قوتیں مختلف اجسام پر عمل کرتی ہیں۔",
+      "grade": 9
+    },
+    {
+      "id": "L-fra-1",
+      "topic": "fractions_decimals",
+      "subject": "Mathematics",
+      "grade": 7,
+      "keywords": "fraction numerator denominator add unlike denominators common denominator LCM",
+      "text_en": "A fraction a/b shows a number of equal parts (a) out of a whole divided into b equal parts. To add fractions with different denominators, first find a common denominator (the LCM of the denominators), rewrite each fraction, then add only the numerators and keep the denominator. Example: 1/2 + 1/3 = 3/6 + 2/6 = 5/6. Never add the denominators together.",
+      "text_ur": "کسر a/b ایک پورے کو b برابر حصوں میں بانٹ کر ان میں سے a حصے ظاہر کرتی ہے۔ مختلف نسب نما والی کسروں کو جمع کرنے کے لیے پہلے مشترک نسب نما (نسب نماؤں کا ذواضعافِ اقل) نکالیں، ہر کسر کو اسی کے مطابق بدلیں، پھر صرف شمار کنندے جمع کریں اور نسب نما وہی رکھیں۔ مثال: 1/2 + 1/3 = 3/6 + 2/6 = 5/6۔ نسب نماؤں کو کبھی آپس میں جمع نہ کریں۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Mathematics Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-Mathematics-6-8_2.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grade VII Units 2-3 (Rational Numbers, Decimals)"
+    },
+    {
+      "id": "L-fra-2",
+      "topic": "fractions_decimals",
+      "subject": "Mathematics",
+      "grade": 7,
+      "keywords": "decimal place value tenths hundredths convert fraction to decimal compare decimals",
+      "text_en": "In a decimal, each digit has a place value: tenths, hundredths, thousandths and so on. To change a fraction to a decimal, divide the numerator by the denominator: 3/4 = 0.75. To compare decimals, write them with the same number of digits: 0.5 = 0.50, so 0.5 is greater than 0.45. When adding decimals, line up the decimal points.",
+      "text_ur": "اعشاریے میں ہر ہندسے کی جگہ کی ایک قدر ہوتی ہے: دسواں، سواں، ہزارواں وغیرہ۔ کسر کو اعشاریہ بنانے کے لیے شمار کنندے کو نسب نما پر تقسیم کریں: 3/4 = 0.75۔ اعشاریوں کا موازنہ کرنے کے لیے ہندسوں کی تعداد برابر کر لیں: 0.5 = 0.50، اس لیے 0.5، 0.45 سے بڑا ہے۔ اعشاریے جمع کرتے وقت اعشاریہ نقطے ایک سیدھ میں رکھیں۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Mathematics Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-Mathematics-6-8_2.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grade VII Units 2-3 (Rational Numbers, Decimals)"
+    },
+    {
+      "id": "L-rat-1",
+      "topic": "ratio_proportion",
+      "subject": "Mathematics",
+      "grade": 6,
+      "keywords": "ratio simplify highest common factor compare quantities share in ratio order",
+      "text_en": "A ratio compares two quantities of the same kind, written a:b. Simplify a ratio by dividing both parts by their highest common factor: 12:18 = 2:3. The order matters: 2:3 is not the same as 3:2. To share an amount in a ratio, add the parts, find the value of one part, then multiply. Example: Rs 500 shared 2:3 has 5 parts, so one part is Rs 100 and the shares are Rs 200 and Rs 300.",
+      "text_ur": "تناسب ایک ہی قسم کی دو مقداروں کا موازنہ کرتا ہے اور a:b لکھا جاتا ہے۔ تناسب کو سادہ کرنے کے لیے دونوں اجزا کو ان کے عاملِ اعظم سے تقسیم کریں: 12:18 = 2:3۔ ترتیب اہم ہے: 2:3 اور 3:2 ایک جیسے نہیں۔ کسی رقم کو تناسب میں بانٹنے کے لیے حصے جمع کریں، ایک حصے کی قیمت نکالیں، پھر ضرب دیں۔ مثال: 500 روپے کو 2:3 میں بانٹیں تو کل 5 حصے ہیں، ایک حصہ 100 روپے ہے اور حصے 200 اور 300 روپے بنتے ہیں۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Mathematics Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-Mathematics-6-8_2.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grade VI Unit 6 (Ratio and Proportion)"
+    },
+    {
+      "id": "L-rat-2",
+      "topic": "ratio_proportion",
+      "subject": "Mathematics",
+      "grade": 6,
+      "keywords": "proportion equal ratios cross multiplication unitary method direct proportion",
+      "text_en": "A proportion says two ratios are equal: a/b = c/d, which means a x d = b x c. In direct proportion, when one quantity is multiplied by a number, the other is multiplied by the same number. Unitary method: if 5 pens cost Rs 100, then 1 pen costs Rs 20, so 8 pens cost 8 x 20 = Rs 160. Always find the value of one unit first.",
+      "text_ur": "ہم نسبتی دو برابر تناسبوں کو ظاہر کرتی ہے: a/b = c/d، یعنی a × d = b × c۔ سیدھی نسبت میں جب ایک مقدار کو کسی عدد سے ضرب دیا جائے تو دوسری مقدار کو بھی اسی عدد سے ضرب ہوتی ہے۔ اکائی کا طریقہ: اگر 5 قلم 100 روپے کے ہیں تو 1 قلم 20 روپے کا ہے، لہٰذا 8 قلم 8 × 20 = 160 روپے کے ہوں گے۔ ہمیشہ پہلے ایک اکائی کی قیمت نکالیں۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Mathematics Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-Mathematics-6-8_2.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grade VI Unit 6 (Ratio and Proportion)"
+    },
+    {
+      "id": "L-alg-1",
+      "topic": "algebraic_expr",
+      "subject": "Mathematics",
+      "grade": 7,
+      "keywords": "algebraic expression term coefficient variable constant like terms combine simplify",
+      "text_en": "An algebraic expression is made of terms joined by + or -. A term has a coefficient (number) and a variable, for example 3x. Like terms have exactly the same variable part and can be combined by adding their coefficients: 3x + 5x = 8x. Unlike terms such as 3x and 2y cannot be combined. Remember x times x is x squared, but x + x is 2x.",
+      "text_ur": "الجبری عبارت ایسے اجزا (جزو) سے بنتی ہے جو + یا − سے جڑے ہوں۔ ہر جزو میں ایک عددی سر (عددی سر یعنی کوایفیشنٹ) اور ایک متغیر ہوتا ہے، مثلاً 3x۔ ہم مثل اجزا کا متغیر حصہ بالکل ایک جیسا ہوتا ہے اور انہیں عددی سروں کو جمع کر کے ملایا جاتا ہے: 3x + 5x = 8x۔ غیر ہم مثل اجزا جیسے 3x اور 2y کو نہیں ملایا جا سکتا۔ یاد رکھیں x × x = x² ہے، لیکن x + x = 2x ہے۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Mathematics Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-Mathematics-6-8_2.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grade VII Unit 8 (Algebraic Expressions, incl. identities)"
+    },
+    {
+      "id": "L-alg-2",
+      "topic": "algebraic_expr",
+      "subject": "Mathematics",
+      "grade": 7,
+      "keywords": "identity square of sum difference of squares expand (a+b)^2 (a-b)^2 (a+b)(a-b)",
+      "text_en": "Three standard identities: (a + b)^2 = a^2 + 2ab + b^2; (a - b)^2 = a^2 - 2ab + b^2; (a + b)(a - b) = a^2 - b^2. Example: (x + 3)^2 = x^2 + 6x + 9. A common mistake is to write x^2 + 9 and forget the middle term 2ab. Check by substituting a number, for example x = 1: (1 + 3)^2 = 16 and 1 + 6 + 9 = 16.",
+      "text_ur": "تین معیاری مماثلتیں: (a + b)² = a² + 2ab + b²؛ (a − b)² = a² − 2ab + b²؛ (a + b)(a − b) = a² − b²۔ مثال: (x + 3)² = x² + 6x + 9۔ عام غلطی یہ ہے کہ x² + 9 لکھ دیا جاتا ہے اور درمیانی جزو 2ab بھول جاتے ہیں۔ جانچنے کے لیے کوئی عدد رکھ کر دیکھیں، مثلاً x = 1: (1 + 3)² = 16 اور 1 + 6 + 9 = 16۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Mathematics Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-Mathematics-6-8_2.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grade VII Unit 8 (Algebraic Expressions, incl. identities)"
+    },
+    {
+      "id": "L-qua-1",
+      "topic": "quadratic_eq",
+      "subject": "Mathematics",
+      "grade": 10,
+      "keywords": "quadratic equation standard form ax^2+bx+c factorisation zero product property roots",
+      "text_en": "A quadratic equation has the standard form ax^2 + bx + c = 0 with a not equal to 0, and has at most two real roots. To solve by factorisation, find two numbers whose product is c and whose sum is b. Example: x^2 - 5x + 6 = 0 becomes (x - 2)(x - 3) = 0. By the zero-product property, x - 2 = 0 or x - 3 = 0, so x = 2 or x = 3.",
+      "text_ur": "دو درجی مساوات کی معیاری شکل ax² + bx + c = 0 ہے جہاں a صفر کے برابر نہیں، اور اس کے زیادہ سے زیادہ دو حقیقی جذر ہوتے ہیں۔ تجزی سے حل کرنے کے لیے ایسے دو اعداد ڈھونڈیں جن کا حاصلِ ضرب c ہو اور مجموعہ b ہو۔ مثال: x² − 5x + 6 = 0 سے (x − 2)(x − 3) = 0 بنتا ہے۔ صفر ضرب کے اصول کے مطابق x − 2 = 0 یا x − 3 = 0، لہٰذا x = 2 یا x = 3۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the national/provincial Grade 10 Mathematics syllabus. Not copied from any textbook. Requires teacher review against the board-approved textbook.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grades IX-X Units 8-9 (Class X)"
+    },
+    {
+      "id": "L-qua-2",
+      "topic": "quadratic_eq",
+      "subject": "Mathematics",
+      "grade": 10,
+      "keywords": "quadratic formula discriminant b^2-4ac nature of roots real distinct repeated no real roots",
+      "text_en": "The quadratic formula is x = (-b +/- sqrt(b^2 - 4ac)) / (2a). The discriminant D = b^2 - 4ac tells the nature of the roots: if D > 0 there are two distinct real roots; if D = 0 there is one repeated real root; if D < 0 there are no real roots. Example: x^2 - 4x + 4 = 0 has D = 16 - 16 = 0, so x = 2 (repeated).",
+      "text_ur": "دو درجی کلیہ x = (−b ± √(b² − 4ac)) / (2a) ہے۔ ممیز D = b² − 4ac جذروں کی نوعیت بتاتا ہے: اگر D > 0 ہو تو دو مختلف حقیقی جذر ہوتے ہیں؛ اگر D = 0 ہو تو ایک دہرا حقیقی جذر ہوتا ہے؛ اگر D < 0 ہو تو کوئی حقیقی جذر نہیں ہوتا۔ مثال: x² − 4x + 4 = 0 میں D = 16 − 16 = 0 ہے، لہٰذا x = 2 (دہرا جذر)۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the national/provincial Grade 10 Mathematics syllabus. Not copied from any textbook. Requires teacher review against the board-approved textbook.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grades IX-X Units 8-9 (Class X)"
+    },
+    {
+      "id": "L-tri-1",
+      "topic": "trig_basics",
+      "subject": "Mathematics",
+      "grade": 10,
+      "keywords": "trigonometry right triangle sine cosine tangent opposite adjacent hypotenuse SOH CAH TOA",
+      "text_en": "In a right-angled triangle, label the sides relative to the angle theta: the hypotenuse is opposite the right angle, the opposite side faces theta, and the adjacent side touches theta. Then sin(theta) = opposite / hypotenuse, cos(theta) = adjacent / hypotenuse and tan(theta) = opposite / adjacent. A memory aid is SOH-CAH-TOA. Example: if opposite = 3 and hypotenuse = 5, then sin(theta) = 3/5.",
+      "text_ur": "قائمہ الزاویہ مثلث میں اضلاع کو زاویہ θ کے لحاظ سے نام دیں: وتر قائمہ زاویے کے سامنے ہوتا ہے، مقابل ضلع θ کے سامنے ہوتا ہے اور ملحقہ ضلع θ کو چھوتا ہے۔ پھر sin θ = مقابل / وتر، cos θ = ملحقہ / وتر اور tan θ = مقابل / ملحقہ ہے۔ یاد رکھنے کے لیے SOH-CAH-TOA استعمال کریں۔ مثال: اگر مقابل = 3 اور وتر = 5 ہو تو sin θ = 3/5۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the national/provincial Grade 10 Mathematics syllabus. Not copied from any textbook. Requires teacher review against the board-approved textbook.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grade VIII Unit 11 and Grades IX-X Unit 16 (Class X)"
+    },
+    {
+      "id": "L-tri-2",
+      "topic": "trig_basics",
+      "subject": "Mathematics",
+      "grade": 10,
+      "keywords": "special angles 30 45 60 degrees trigonometric ratios table ladder height application",
+      "text_en": "Special angle values: sin 30 = 1/2, sin 45 = sqrt(2)/2, sin 60 = sqrt(3)/2; cos 30 = sqrt(3)/2, cos 45 = sqrt(2)/2, cos 60 = 1/2; tan 30 = 1/sqrt(3), tan 45 = 1, tan 60 = sqrt(3). Application: a 10 m ladder leaning at 60 degrees to the ground reaches a height of 10 x sin 60 = about 8.66 m, because the height is opposite the angle and the ladder is the hypotenuse. Also sin^2 + cos^2 = 1.",
+      "text_ur": "خاص زاویوں کی قیمتیں: sin 30° = 1/2، sin 45° = √2/2، sin 60° = √3/2؛ cos 30° = √3/2، cos 45° = √2/2، cos 60° = 1/2؛ tan 30° = 1/√3، tan 45° = 1، tan 60° = √3۔ اطلاق: 10 میٹر لمبی سیڑھی زمین سے 60° کا زاویہ بنا کر ٹکی ہو تو وہ 10 × sin 60° ≈ 8.66 میٹر کی بلندی تک پہنچتی ہے، کیونکہ بلندی زاویے کے مقابل ہے اور سیڑھی وتر ہے۔ نیز sin² θ + cos² θ = 1۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the national/provincial Grade 10 Mathematics syllabus. Not copied from any textbook. Requires teacher review against the board-approved textbook.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed",
+      "curriculum_ref": "National Curriculum for Mathematics 2006, Grade VIII Unit 11 and Grades IX-X Unit 16 (Class X)"
+    },
+    {
+      "id": "L-cel-1",
+      "topic": "cells",
+      "subject": "Science",
+      "grade": 6,
+      "keywords": "cell basic unit of life unicellular multicellular amoeba Robert Hooke cell theory",
+      "text_en": "The cell is the basic unit of structure and function in living things. Some organisms, such as amoeba, are unicellular (one cell); others, such as humans and trees, are multicellular. Robert Hooke first observed cells in thin slices of cork in 1665. Cell theory says that all living things are made of cells and that new cells come from existing cells.",
+      "text_ur": "خلیہ جاندار چیزوں کی ساخت اور کام کی بنیادی اکائی ہے۔ کچھ جاندار، جیسے امیبا، یک خلوی ہوتے ہیں (ایک خلیہ)؛ دوسرے، جیسے انسان اور درخت، کثیر خلوی ہوتے ہیں۔ رابرٹ ہُک نے 1665 میں کارک کے باریک ٹکڑوں میں سب سے پہلے خلیے دیکھے۔ خلوی نظریہ کہتا ہے کہ تمام جاندار خلیوں سے بنے ہیں اور نئے خلیے پہلے سے موجود خلیوں سے بنتے ہیں۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Science Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-General-Science-6-8.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "L-cel-2",
+      "topic": "cells",
+      "subject": "Science",
+      "grade": 6,
+      "keywords": "cell parts nucleus membrane cytoplasm cell wall chloroplast vacuole plant cell animal cell",
+      "text_en": "The cell membrane controls what enters and leaves the cell. The nucleus controls the cell's activities and holds its genetic material. The cytoplasm is the jelly-like fluid where many chemical reactions happen. Plant cells also have a rigid cell wall, chloroplasts for photosynthesis and a large vacuole; animal cells do not have a cell wall or chloroplasts.",
+      "text_ur": "خلوی جھلی طے کرتی ہے کہ خلیے میں کیا داخل ہو اور کیا باہر نکلے۔ مرکزہ خلیے کی سرگرمیوں کو قابو میں رکھتا ہے اور اس میں موروثی مواد ہوتا ہے۔ خلوی مادہ (سائٹوپلازم) جیلی جیسا سیال ہے جس میں بہت سے کیمیائی عمل ہوتے ہیں۔ نباتاتی خلیوں میں اس کے علاوہ سخت خلوی دیوار، ضیائی تالیف کے لیے کلوروپلاسٹ اور ایک بڑا ریک (ویکیول) بھی ہوتا ہے؛ حیوانی خلیوں میں خلوی دیوار اور کلوروپلاسٹ نہیں ہوتے۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Science Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-General-Science-6-8.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "L-frc-1",
+      "topic": "force_pressure",
+      "subject": "Science",
+      "grade": 8,
+      "keywords": "force push pull newton contact non-contact gravity magnetic friction effects of force",
+      "text_en": "A force is a push or a pull, measured in newtons (N). A force can change the speed of an object, change its direction of motion, or change its shape. Contact forces, such as friction, need touching; non-contact forces, such as gravity and magnetic force, act at a distance. Friction acts opposite to the direction of motion and slows moving objects.",
+      "text_ur": "قوت دھکیلنے یا کھینچنے کا عمل ہے اور نیوٹن (N) میں ناپی جاتی ہے۔ قوت کسی چیز کی رفتار بدل سکتی ہے، اس کی حرکت کی سمت بدل سکتی ہے یا اس کی شکل بدل سکتی ہے۔ رابطے والی قوتیں، جیسے رگڑ، چھونے سے عمل کرتی ہیں؛ بغیر رابطے والی قوتیں، جیسے کششِ ثقل اور مقناطیسی قوت، فاصلے سے عمل کرتی ہیں۔ رگڑ حرکت کی مخالف سمت میں عمل کرتی ہے اور چلتی چیزوں کو آہستہ کرتی ہے۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Science Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-General-Science-6-8.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "L-frc-2",
+      "topic": "force_pressure",
+      "subject": "Science",
+      "grade": 8,
+      "keywords": "pressure force area pascal sharp knife tyres snow liquid pressure depth",
+      "text_en": "Pressure is the force acting on each unit of area: pressure = force / area. Its SI unit is the pascal (Pa), where 1 Pa = 1 N/m^2. For the same force, a smaller area gives greater pressure, which is why a sharp knife cuts easily and a nail has a pointed tip. Wide tyres and snowshoes spread the force over a larger area to reduce pressure. Pressure in a liquid increases with depth.",
+      "text_ur": "دباؤ فی اکائی رقبہ پر لگنے والی قوت ہے: دباؤ = قوت / رقبہ۔ اس کی SI اکائی پاسکل (Pa) ہے، جہاں 1 Pa = 1 N/m²۔ ایک ہی قوت کے لیے چھوٹا رقبہ زیادہ دباؤ دیتا ہے، اسی لیے تیز چاقو آسانی سے کاٹتا ہے اور کیل کی نوک نوکیلی ہوتی ہے۔ چوڑے ٹائر اور برف کے جوتے قوت کو بڑے رقبے پر پھیلا کر دباؤ کم کرتے ہیں۔ مائع میں دباؤ گہرائی کے ساتھ بڑھتا ہے۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the Single National Curriculum Science Grades VI-VIII (https://dcte.kpese.gov.pk/wp-content/uploads/2022/12/SNC-General-Science-6-8.pdf). Not copied from any textbook. Requires teacher review.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "L-ato-1",
+      "topic": "atomic_structure",
+      "subject": "Science",
+      "grade": 9,
+      "keywords": "atom nucleus proton neutron electron atomic number mass number neutral atom",
+      "text_en": "An atom has a central nucleus containing positively charged protons and neutral neutrons, with negatively charged electrons moving in shells around it. The atomic number (Z) is the number of protons. The mass number (A) is protons plus neutrons, so neutrons = A - Z. A neutral atom has equal numbers of protons and electrons.",
+      "text_ur": "ایٹم کے مرکز میں مرکزہ ہوتا ہے جس میں مثبت چارج والے پروٹون اور غیر چارج شدہ نیوٹرون ہوتے ہیں، اور منفی چارج والے الیکٹران اس کے گرد خولوں میں گھومتے ہیں۔ ایٹمی عدد (Z) پروٹونوں کی تعداد ہے۔ کمیتی عدد (A) پروٹون اور نیوٹرون کا مجموعہ ہے، لہٰذا نیوٹرون = A − Z۔ غیر جانبدار ایٹم میں پروٹون اور الیکٹران کی تعداد برابر ہوتی ہے۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the national/provincial Grade 9 Science syllabus. Not copied from any textbook. Requires teacher review against the board-approved textbook.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "L-ato-2",
+      "topic": "atomic_structure",
+      "subject": "Science",
+      "grade": 9,
+      "keywords": "electron configuration shells 2 8 8 sodium isotopes valence electrons carbon-14",
+      "text_en": "Electrons fill shells in order: the first shell holds up to 2, the second up to 8 and the third up to 8 for the first 20 elements. Sodium (Z = 11) has the arrangement 2, 8, 1. Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons, such as carbon-12 and carbon-14. The electrons in the outermost shell, called valence electrons, decide how an atom reacts.",
+      "text_ur": "الیکٹران خولوں کو ترتیب سے بھرتے ہیں: پہلے بیس عناصر کے لیے پہلے خول میں زیادہ سے زیادہ 2، دوسرے میں 8 اور تیسرے میں 8 الیکٹران ہو سکتے ہیں۔ سوڈیم (Z = 11) کی ترتیب 2، 8، 1 ہے۔ ہم جا (آئسوٹوپس) ایک ہی عنصر کے وہ ایٹم ہیں جن میں پروٹون برابر مگر نیوٹرون مختلف ہوں، جیسے کاربن-12 اور کاربن-14۔ سب سے بیرونی خول کے الیکٹران، جنہیں گرفتی (ویلنس) الیکٹران کہتے ہیں، طے کرتے ہیں کہ ایٹم کیسے عمل کرے گا۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the national/provincial Grade 9 Science syllabus. Not copied from any textbook. Requires teacher review against the board-approved textbook.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "L-ele-1",
+      "topic": "electricity",
+      "subject": "Science",
+      "grade": 10,
+      "keywords": "electric current ampere potential difference voltage resistance ohm Ohm's law V=IR",
+      "text_en": "Electric current is the flow of electric charge, measured in amperes (A). Potential difference (voltage) is the energy given to each unit of charge, measured in volts (V). Resistance is the opposition to current, measured in ohms. Ohm's law says V = I x R for a conductor at constant temperature, so I = V / R. Example: 12 V across 4 ohms gives I = 12 / 4 = 3 A.",
+      "text_ur": "برقی رو برقی چارج کا بہاؤ ہے اور ایمپیئر (A) میں ناپی جاتی ہے۔ مخفی فرق (وولٹیج) ہر اکائی چارج کو دی جانے والی توانائی ہے اور وولٹ (V) میں ناپا جاتا ہے۔ مزاحمت رو کی مخالفت ہے اور اوہم میں ناپی جاتی ہے۔ اوہم کا قانون کہتا ہے کہ یکساں درجہ حرارت پر موصل کے لیے V = I × R، لہٰذا I = V / R۔ مثال: 4 اوہم پر 12 وولٹ ہوں تو I = 12 / 4 = 3 ایمپیئر۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the national/provincial Grade 10 Science syllabus. Not copied from any textbook. Requires teacher review against the board-approved textbook.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "L-ele-2",
+      "topic": "electricity",
+      "subject": "Science",
+      "grade": 10,
+      "keywords": "series parallel circuit total resistance power P=VI household appliances",
+      "text_en": "In a series circuit the same current flows through every resistor and the resistances add: R = R1 + R2. In a parallel circuit each branch has the same voltage and the total resistance is less than the smallest branch: 1/R = 1/R1 + 1/R2. Electrical power is P = V x I, measured in watts. Household appliances are connected in parallel so each gets the full supply voltage and can be switched on or off independently.",
+      "text_ur": "سلسلہ وار دور میں ہر مزاحم سے ایک ہی رو گزرتی ہے اور مزاحمتیں جمع ہوتی ہیں: R = R1 + R2۔ متوازی دور میں ہر شاخ پر وولٹیج یکساں ہوتی ہے اور کل مزاحمت سب سے چھوٹی شاخ کی مزاحمت سے کم ہوتی ہے: 1/R = 1/R1 + 1/R2۔ برقی طاقت P = V × I ہے اور واٹ میں ناپی جاتی ہے۔ گھریلو آلات متوازی جوڑے جاتے ہیں تاکہ ہر ایک کو پوری سپلائی وولٹیج ملے اور وہ الگ الگ چالو یا بند ہو سکیں۔",
+      "source": "Original explanatory note written for TaleemAI, topic-aligned to the national/provincial Grade 10 Science syllabus. Not copied from any textbook. Requires teacher review against the board-approved textbook.",
+      "license": "Original content (CC BY 4.0 proposed for this dataset)",
+      "review_status": "unreviewed"
+    }
+  ],
+  "questions": [
+    {
+      "id": "int1",
+      "topic": "integers",
+      "q": {
+        "en": "What is 5 - (-3)?",
+        "ur": "5 − (−3) کی قیمت کیا ہے؟"
+      },
+      "options": [
+        {
+          "t": "2",
+          "ok": false,
+          "m": "sign_error"
+        },
+        {
+          "t": "8",
+          "ok": true
+        },
+        {
+          "t": "-8",
+          "ok": false,
+          "m": "ignored_double_negative"
+        },
+        {
+          "t": "-2",
+          "ok": false,
+          "m": "sign_error"
+        }
+      ],
+      "explain": {
+        "en": "Subtracting a negative is the same as adding: 5 + 3 = 8.",
+        "ur": "منفی عدد کو منفی کرنا جمع کرنے کے برابر ہے: 5 + 3 = 8۔"
+      }
+    },
+    {
+      "id": "int2",
+      "topic": "integers",
+      "q": {
+        "en": "What is (-4) x (-3)?",
+        "ur": "(−4) × (−3) کی قیمت کیا ہے؟"
+      },
+      "options": [
+        {
+          "t": "-12",
+          "ok": false,
+          "m": "negative_product_rule"
+        },
+        {
+          "t": "12",
+          "ok": true
+        },
+        {
+          "t": "-7",
+          "ok": false,
+          "m": "added_instead_of_multiplied"
+        },
+        {
+          "t": "7",
+          "ok": false,
+          "m": "added_instead_of_multiplied"
+        }
+      ],
+      "explain": {
+        "en": "Negative x negative = positive, so 4 x 3 = 12.",
+        "ur": "منفی × منفی = مثبت، لہٰذا 4 × 3 = 12۔"
+      }
+    },
+    {
+      "id": "int3",
+      "topic": "integers",
+      "q": {
+        "en": "Which is the greatest: -7, -2, 0, -10?",
+        "ur": "سب سے بڑا عدد کون سا ہے: −7، −2، 0، −10؟"
+      },
+      "options": [
+        {
+          "t": "0",
+          "ok": true
+        },
+        {
+          "t": "-2",
+          "ok": false,
+          "m": "ignores_zero"
+        },
+        {
+          "t": "-10",
+          "ok": false,
+          "m": "larger_magnitude_means_larger"
+        },
+        {
+          "t": "-7",
+          "ok": false,
+          "m": "larger_magnitude_means_larger"
+        }
+      ],
+      "explain": {
+        "en": "On the number line, 0 lies to the right of every negative number.",
+        "ur": "عددی خط پر 0 ہر منفی عدد کے دائیں طرف ہوتا ہے۔"
+      }
+    },
+    {
+      "id": "lin1",
+      "topic": "linear_eq",
+      "q": {
+        "en": "Solve: x + 5 = 12",
+        "ur": "حل کریں: x + 5 = 12"
+      },
+      "options": [
+        {
+          "t": "17",
+          "ok": false,
+          "m": "inverse_operation_error"
+        },
+        {
+          "t": "7",
+          "ok": true
+        },
+        {
+          "t": "-7",
+          "ok": false,
+          "m": "sign_error"
+        },
+        {
+          "t": "60",
+          "ok": false,
+          "m": "inverse_operation_error"
+        }
+      ],
+      "explain": {
+        "en": "Subtract 5 from both sides: x = 12 - 5 = 7.",
+        "ur": "دونوں طرف سے 5 منفی کریں: x = 12 − 5 = 7۔"
+      }
+    },
+    {
+      "id": "lin2",
+      "topic": "linear_eq",
+      "q": {
+        "en": "Solve: 3x - 4 = 11",
+        "ur": "حل کریں: 3x − 4 = 11"
+      },
+      "options": [
+        {
+          "t": "5",
+          "ok": true
+        },
+        {
+          "t": "15",
+          "ok": false,
+          "m": "forgot_to_divide"
+        },
+        {
+          "t": "7/3",
+          "ok": false,
+          "m": "inverse_operation_error"
+        },
+        {
+          "t": "-5",
+          "ok": false,
+          "m": "sign_error"
+        }
+      ],
+      "explain": {
+        "en": "Add 4: 3x = 15. Divide by 3: x = 5.",
+        "ur": "4 جمع کریں: 3x = 15۔ پھر 3 سے تقسیم کریں: x = 5۔"
+      }
+    },
+    {
+      "id": "lin3",
+      "topic": "linear_eq",
+      "q": {
+        "en": "Solve: -2x = 8",
+        "ur": "حل کریں: −2x = 8"
+      },
+      "options": [
+        {
+          "t": "-4",
+          "ok": true
+        },
+        {
+          "t": "4",
+          "ok": false,
+          "m": "sign_error"
+        },
+        {
+          "t": "-16",
+          "ok": false,
+          "m": "inverse_operation_error"
+        },
+        {
+          "t": "6",
+          "ok": false,
+          "m": "balance_error"
+        }
+      ],
+      "explain": {
+        "en": "Divide both sides by -2: x = 8 / (-2) = -4.",
+        "ur": "دونوں طرف −2 سے تقسیم کریں: x = 8 ÷ (−2) = −4۔"
+      }
+    },
+    {
+      "id": "pho1",
+      "topic": "photosynthesis",
+      "q": {
+        "en": "Which gas do plants take in for photosynthesis?",
+        "ur": "ضیائی تالیف کے لیے پودے کون سی گیس لیتے ہیں؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Carbon dioxide",
+            "ur": "کاربن ڈائی آکسائیڈ"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "Oxygen",
+            "ur": "آکسیجن"
+          },
+          "ok": false,
+          "m": "gas_confusion"
+        },
+        {
+          "t": {
+            "en": "Nitrogen",
+            "ur": "نائٹروجن"
+          },
+          "ok": false,
+          "m": "gas_confusion"
+        },
+        {
+          "t": {
+            "en": "Hydrogen",
+            "ur": "ہائیڈروجن"
+          },
+          "ok": false,
+          "m": "gas_confusion"
+        }
+      ],
+      "explain": {
+        "en": "Plants absorb carbon dioxide through stomata and release oxygen.",
+        "ur": "پودے روزنوں سے کاربن ڈائی آکسائیڈ لیتے ہیں اور آکسیجن خارج کرتے ہیں۔"
+      }
+    },
+    {
+      "id": "pho2",
+      "topic": "photosynthesis",
+      "q": {
+        "en": "Which pigment in leaves absorbs sunlight?",
+        "ur": "پتوں میں کون سا رنگدار مادہ سورج کی روشنی جذب کرتا ہے؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Chlorophyll",
+            "ur": "کلوروفل"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "Glucose",
+            "ur": "گلوکوز"
+          },
+          "ok": false,
+          "m": "product_vs_pigment"
+        },
+        {
+          "t": {
+            "en": "Stomata",
+            "ur": "روزنے (سٹومیٹا)"
+          },
+          "ok": false,
+          "m": "structure_vs_pigment"
+        },
+        {
+          "t": {
+            "en": "Haemoglobin",
+            "ur": "ہیموگلوبن"
+          },
+          "ok": false,
+          "m": "confuses_with_blood"
+        }
+      ],
+      "explain": {
+        "en": "Chlorophyll, inside chloroplasts, absorbs light energy.",
+        "ur": "کلوروپلاسٹ کے اندر موجود کلوروفل روشنی کی توانائی جذب کرتا ہے۔"
+      }
+    },
+    {
+      "id": "pho3",
+      "topic": "photosynthesis",
+      "q": {
+        "en": "What are the products of photosynthesis?",
+        "ur": "ضیائی تالیف کے حاصل (پروڈکٹس) کیا ہیں؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Glucose and oxygen",
+            "ur": "گلوکوز اور آکسیجن"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "Carbon dioxide and water",
+            "ur": "کاربن ڈائی آکسائیڈ اور پانی"
+          },
+          "ok": false,
+          "m": "reactants_vs_products"
+        },
+        {
+          "t": {
+            "en": "Glucose and carbon dioxide",
+            "ur": "گلوکوز اور کاربن ڈائی آکسائیڈ"
+          },
+          "ok": false,
+          "m": "gas_confusion"
+        },
+        {
+          "t": {
+            "en": "Oxygen and water",
+            "ur": "آکسیجن اور پانی"
+          },
+          "ok": false,
+          "m": "reactants_vs_products"
+        }
+      ],
+      "explain": {
+        "en": "Carbon dioxide and water are the inputs; glucose and oxygen are the outputs.",
+        "ur": "کاربن ڈائی آکسائیڈ اور پانی داخل ہوتے ہیں؛ گلوکوز اور آکسیجن حاصل ہوتے ہیں۔"
+      }
+    },
+    {
+      "id": "new1",
+      "topic": "newton",
+      "q": {
+        "en": "What force is needed to accelerate a 2 kg mass at 4 m/s2?",
+        "ur": "2 کلوگرام کمیت کو 4 میٹر فی سیکنڈ² اسراع دینے کے لیے کتنی قوت چاہیے؟"
+      },
+      "options": [
+        {
+          "t": "8 N",
+          "ok": true
+        },
+        {
+          "t": "2 N",
+          "ok": false,
+          "m": "formula_confusion"
+        },
+        {
+          "t": "6 N",
+          "ok": false,
+          "m": "added_instead_of_multiplied"
+        },
+        {
+          "t": "0.5 N",
+          "ok": false,
+          "m": "formula_confusion"
+        }
+      ],
+      "explain": {
+        "en": "F = ma = 2 x 4 = 8 N.",
+        "ur": "F = ma = 2 × 4 = 8 N۔"
+      }
+    },
+    {
+      "id": "new2",
+      "topic": "newton",
+      "q": {
+        "en": "A ball rolls on frictionless ice. What happens to it?",
+        "ur": "ایک گیند بغیر رگڑ والی برف پر لڑھکتی ہے۔ اس کے ساتھ کیا ہوگا؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "It keeps moving at constant speed",
+            "ur": "یہ یکساں رفتار سے چلتی رہے گی"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "It slows down because nothing pushes it",
+            "ur": "یہ آہستہ ہو جائے گی کیونکہ کچھ اسے دھکیل نہیں رہا"
+          },
+          "ok": false,
+          "m": "force_needed_for_motion"
+        },
+        {
+          "t": {
+            "en": "It speeds up",
+            "ur": "اس کی رفتار بڑھ جائے گی"
+          },
+          "ok": false,
+          "m": "force_needed_for_motion"
+        },
+        {
+          "t": {
+            "en": "It stops immediately",
+            "ur": "یہ فوراً رک جائے گی"
+          },
+          "ok": false,
+          "m": "force_needed_for_motion"
+        }
+      ],
+      "explain": {
+        "en": "With no unbalanced force, inertia keeps it moving at constant velocity.",
+        "ur": "غیر متوازن قوت نہ ہو تو جمود کی وجہ سے یہ یکساں رفتار سے چلتی رہتی ہے۔"
+      }
+    },
+    {
+      "id": "new3",
+      "topic": "newton",
+      "q": {
+        "en": "You push a wall and the wall pushes back on you. Which law is this?",
+        "ur": "آپ دیوار کو دھکیلتے ہیں اور دیوار آپ کو واپس دھکیلتی ہے۔ یہ کون سا قانون ہے؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Third law",
+            "ur": "تیسرا قانون"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "First law",
+            "ur": "پہلا قانون"
+          },
+          "ok": false,
+          "m": "law_confusion"
+        },
+        {
+          "t": {
+            "en": "Second law",
+            "ur": "دوسرا قانون"
+          },
+          "ok": false,
+          "m": "law_confusion"
+        },
+        {
+          "t": {
+            "en": "Law of inertia only",
+            "ur": "صرف قانونِ جمود"
+          },
+          "ok": false,
+          "m": "law_confusion"
+        }
+      ],
+      "explain": {
+        "en": "Action and reaction are equal and opposite (Newton's third law).",
+        "ur": "عمل اور ردِعمل برابر اور مخالف ہوتے ہیں (نیوٹن کا تیسرا قانون)۔"
+      }
+    },
+    {
+      "id": "fra1",
+      "topic": "fractions_decimals",
+      "difficulty": 1,
+      "q": {
+        "en": "What is 1/2 + 1/3?",
+        "ur": "1/2 + 1/3 کی قیمت کیا ہے؟"
+      },
+      "options": [
+        {
+          "t": "2/5",
+          "ok": false,
+          "m": "added_tops_and_bottoms"
+        },
+        {
+          "t": "5/6",
+          "ok": true
+        },
+        {
+          "t": "1/6",
+          "ok": false,
+          "m": "multiplied_instead_of_added"
+        },
+        {
+          "t": "2/6",
+          "ok": false,
+          "m": "forgot_to_convert_numerator"
+        }
+      ],
+      "explain": {
+        "en": "Use the common denominator 6: 3/6 + 2/6 = 5/6.",
+        "ur": "مشترک نسب نما 6 لیں: 3/6 + 2/6 = 5/6۔"
+      }
+    },
+    {
+      "id": "fra2",
+      "topic": "fractions_decimals",
+      "difficulty": 1,
+      "q": {
+        "en": "Write 3/4 as a decimal.",
+        "ur": "3/4 کو اعشاریے میں لکھیں۔"
+      },
+      "options": [
+        {
+          "t": "0.75",
+          "ok": true
+        },
+        {
+          "t": "0.34",
+          "ok": false,
+          "m": "wrote_digits_side_by_side"
+        },
+        {
+          "t": "3.4",
+          "ok": false,
+          "m": "misplaced_decimal_point"
+        },
+        {
+          "t": "0.25",
+          "ok": false,
+          "m": "used_complement"
+        }
+      ],
+      "explain": {
+        "en": "Divide 3 by 4 to get 0.75.",
+        "ur": "3 کو 4 پر تقسیم کریں تو 0.75 ملتا ہے۔"
+      }
+    },
+    {
+      "id": "fra3",
+      "topic": "fractions_decimals",
+      "difficulty": 1,
+      "q": {
+        "en": "Which is greater, 0.5 or 0.45?",
+        "ur": "کون سا بڑا ہے: 0.5 یا 0.45؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "0.5",
+            "ur": "0.5"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "0.45",
+            "ur": "0.45"
+          },
+          "ok": false,
+          "m": "longer_decimal_is_bigger"
+        },
+        {
+          "t": {
+            "en": "They are equal",
+            "ur": "دونوں برابر ہیں"
+          },
+          "ok": false,
+          "m": "ignored_place_value"
+        },
+        {
+          "t": {
+            "en": "Cannot be compared",
+            "ur": "موازنہ نہیں ہو سکتا"
+          },
+          "ok": false,
+          "m": "guessing"
+        }
+      ],
+      "explain": {
+        "en": "Write 0.5 as 0.50. Since 50 hundredths is more than 45 hundredths, 0.5 is greater.",
+        "ur": "0.5 کو 0.50 لکھیں۔ 50 سواں حصے، 45 سواں حصوں سے زیادہ ہیں، اس لیے 0.5 بڑا ہے۔"
+      }
+    },
+    {
+      "id": "rat1",
+      "topic": "ratio_proportion",
+      "difficulty": 1,
+      "q": {
+        "en": "Simplify the ratio 12:18.",
+        "ur": "تناسب 12:18 کو سادہ کریں۔"
+      },
+      "options": [
+        {
+          "t": "2:3",
+          "ok": true
+        },
+        {
+          "t": "6:9",
+          "ok": false,
+          "m": "partial_simplification"
+        },
+        {
+          "t": "3:2",
+          "ok": false,
+          "m": "reversed_order"
+        },
+        {
+          "t": "4:6",
+          "ok": false,
+          "m": "partial_simplification"
+        }
+      ],
+      "explain": {
+        "en": "The highest common factor of 12 and 18 is 6, so 12:18 = 2:3.",
+        "ur": "12 اور 18 کا عاملِ اعظم 6 ہے، لہٰذا 12:18 = 2:3۔"
+      }
+    },
+    {
+      "id": "rat2",
+      "topic": "ratio_proportion",
+      "difficulty": 2,
+      "q": {
+        "en": "Rs 500 is shared in the ratio 2:3. What is the smaller share?",
+        "ur": "500 روپے 2:3 کے تناسب میں بانٹے گئے۔ چھوٹا حصہ کتنا ہے؟"
+      },
+      "options": [
+        {
+          "t": "Rs 200",
+          "ok": true
+        },
+        {
+          "t": "Rs 250",
+          "ok": false,
+          "m": "assumed_equal_split"
+        },
+        {
+          "t": "Rs 300",
+          "ok": false,
+          "m": "took_larger_part"
+        },
+        {
+          "t": "Rs 100",
+          "ok": false,
+          "m": "used_one_part_only"
+        }
+      ],
+      "explain": {
+        "en": "There are 2 + 3 = 5 parts; one part is Rs 100, so the smaller share is 2 x 100 = Rs 200.",
+        "ur": "کل 2 + 3 = 5 حصے ہیں؛ ایک حصہ 100 روپے ہے، لہٰذا چھوٹا حصہ 2 × 100 = 200 روپے ہے۔"
+      }
+    },
+    {
+      "id": "rat3",
+      "topic": "ratio_proportion",
+      "difficulty": 2,
+      "q": {
+        "en": "If 5 pens cost Rs 100, what do 8 pens cost?",
+        "ur": "اگر 5 قلم 100 روپے کے ہوں تو 8 قلم کتنے کے ہوں گے؟"
+      },
+      "options": [
+        {
+          "t": "Rs 160",
+          "ok": true
+        },
+        {
+          "t": "Rs 103",
+          "ok": false,
+          "m": "additive_instead_of_multiplicative"
+        },
+        {
+          "t": "Rs 62.5",
+          "ok": false,
+          "m": "inverted_proportion"
+        },
+        {
+          "t": "Rs 800",
+          "ok": false,
+          "m": "forgot_unit_price"
+        }
+      ],
+      "explain": {
+        "en": "One pen costs 100 / 5 = Rs 20, so 8 pens cost 8 x 20 = Rs 160.",
+        "ur": "ایک قلم 100 / 5 = 20 روپے کا ہے، لہٰذا 8 قلم 8 × 20 = 160 روپے کے ہوں گے۔"
+      }
+    },
+    {
+      "id": "alg1",
+      "topic": "algebraic_expr",
+      "difficulty": 1,
+      "q": {
+        "en": "Simplify 3x + 5x.",
+        "ur": "3x + 5x کو سادہ کریں۔"
+      },
+      "options": [
+        {
+          "t": "8x",
+          "ok": true
+        },
+        {
+          "t": "8x^2",
+          "ok": false,
+          "m": "changed_power_when_adding"
+        },
+        {
+          "t": "15x",
+          "ok": false,
+          "m": "multiplied_coefficients"
+        },
+        {
+          "t": {
+            "en": "It cannot be simplified",
+            "ur": "اسے سادہ نہیں کیا جا سکتا"
+          },
+          "ok": false,
+          "m": "missed_like_terms"
+        }
+      ],
+      "explain": {
+        "en": "3x and 5x are like terms, so add the coefficients: 3 + 5 = 8, giving 8x.",
+        "ur": "3x اور 5x ہم مثل اجزا ہیں، اس لیے عددی سر جمع کریں: 3 + 5 = 8، یعنی 8x۔"
+      }
+    },
+    {
+      "id": "alg2",
+      "topic": "algebraic_expr",
+      "difficulty": 2,
+      "q": {
+        "en": "Expand (x + 3)^2.",
+        "ur": "(x + 3)² کو پھیلائیں۔"
+      },
+      "options": [
+        {
+          "t": "x^2 + 6x + 9",
+          "ok": true
+        },
+        {
+          "t": "x^2 + 9",
+          "ok": false,
+          "m": "dropped_middle_term"
+        },
+        {
+          "t": "x^2 + 3x + 9",
+          "ok": false,
+          "m": "forgot_factor_two"
+        },
+        {
+          "t": "2x + 6",
+          "ok": false,
+          "m": "doubled_instead_of_squared"
+        }
+      ],
+      "explain": {
+        "en": "(a + b)^2 = a^2 + 2ab + b^2, so (x + 3)^2 = x^2 + 2(x)(3) + 9 = x^2 + 6x + 9.",
+        "ur": "(a + b)² = a² + 2ab + b²، لہٰذا (x + 3)² = x² + 2(x)(3) + 9 = x² + 6x + 9۔"
+      }
+    },
+    {
+      "id": "alg3",
+      "topic": "algebraic_expr",
+      "difficulty": 2,
+      "q": {
+        "en": "Simplify (a + 4)(a - 4).",
+        "ur": "(a + 4)(a − 4) کو سادہ کریں۔"
+      },
+      "options": [
+        {
+          "t": "a^2 - 16",
+          "ok": true
+        },
+        {
+          "t": "a^2 + 16",
+          "ok": false,
+          "m": "sign_error_difference_of_squares"
+        },
+        {
+          "t": "a^2 - 8a + 16",
+          "ok": false,
+          "m": "confused_with_square_of_difference"
+        },
+        {
+          "t": "a^2 - 8",
+          "ok": false,
+          "m": "forgot_to_square_constant"
+        }
+      ],
+      "explain": {
+        "en": "(a + b)(a - b) = a^2 - b^2, so the answer is a^2 - 4^2 = a^2 - 16.",
+        "ur": "(a + b)(a − b) = a² − b²، لہٰذا جواب a² − 4² = a² − 16 ہے۔"
+      }
+    },
+    {
+      "id": "qua1",
+      "topic": "quadratic_eq",
+      "difficulty": 2,
+      "q": {
+        "en": "Solve x^2 - 5x + 6 = 0.",
+        "ur": "x² − 5x + 6 = 0 کو حل کریں۔"
+      },
+      "options": [
+        {
+          "t": "x = 2 or x = 3",
+          "ok": true
+        },
+        {
+          "t": "x = -2 or x = -3",
+          "ok": false,
+          "m": "sign_error_in_roots"
+        },
+        {
+          "t": "x = 1 or x = 6",
+          "ok": false,
+          "m": "ignored_middle_term"
+        },
+        {
+          "t": "x = 5 or x = 6",
+          "ok": false,
+          "m": "used_coefficients_as_roots"
+        }
+      ],
+      "explain": {
+        "en": "Factorise: (x - 2)(x - 3) = 0, so x = 2 or x = 3. Check: 2 x 3 = 6 and 2 + 3 = 5.",
+        "ur": "تجزی کریں: (x − 2)(x − 3) = 0، لہٰذا x = 2 یا x = 3۔ جانچ: 2 × 3 = 6 اور 2 + 3 = 5۔"
+      }
+    },
+    {
+      "id": "qua2",
+      "topic": "quadratic_eq",
+      "difficulty": 3,
+      "q": {
+        "en": "How many real roots does x^2 + 2x + 5 = 0 have?",
+        "ur": "x² + 2x + 5 = 0 کے کتنے حقیقی جذر ہیں؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "None",
+            "ur": "کوئی نہیں"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "Two distinct roots",
+            "ur": "دو مختلف جذر"
+          },
+          "ok": false,
+          "m": "assumed_always_two_roots"
+        },
+        {
+          "t": {
+            "en": "One repeated root",
+            "ur": "ایک دہرا جذر"
+          },
+          "ok": false,
+          "m": "misread_discriminant"
+        },
+        {
+          "t": {
+            "en": "Infinitely many",
+            "ur": "لامحدود"
+          },
+          "ok": false,
+          "m": "guessing"
+        }
+      ],
+      "explain": {
+        "en": "D = b^2 - 4ac = 4 - 20 = -16, which is negative, so there are no real roots.",
+        "ur": "D = b² − 4ac = 4 − 20 = −16 منفی ہے، لہٰذا کوئی حقیقی جذر نہیں۔"
+      }
+    },
+    {
+      "id": "qua3",
+      "topic": "quadratic_eq",
+      "difficulty": 2,
+      "q": {
+        "en": "What are the roots of (x - 4)(x + 1) = 0?",
+        "ur": "(x − 4)(x + 1) = 0 کے جذر کیا ہیں؟"
+      },
+      "options": [
+        {
+          "t": "x = 4 or x = -1",
+          "ok": true
+        },
+        {
+          "t": "x = -4 or x = 1",
+          "ok": false,
+          "m": "sign_error_in_roots"
+        },
+        {
+          "t": "x = 4 or x = 1",
+          "ok": false,
+          "m": "ignored_sign_of_factor"
+        },
+        {
+          "t": "x = 0",
+          "ok": false,
+          "m": "misapplied_zero_product"
+        }
+      ],
+      "explain": {
+        "en": "Set each factor to zero: x - 4 = 0 gives x = 4; x + 1 = 0 gives x = -1.",
+        "ur": "ہر جزوِ ضربی کو صفر کے برابر رکھیں: x − 4 = 0 سے x = 4؛ x + 1 = 0 سے x = −1۔"
+      }
+    },
+    {
+      "id": "tri1",
+      "topic": "trig_basics",
+      "difficulty": 1,
+      "q": {
+        "en": "In a right triangle, the side opposite angle theta is 3 and the hypotenuse is 5. What is sin(theta)?",
+        "ur": "ایک قائمہ الزاویہ مثلث میں زاویہ θ کے مقابل ضلع 3 اور وتر 5 ہے۔ sin θ کیا ہے؟"
+      },
+      "options": [
+        {
+          "t": "3/5",
+          "ok": true
+        },
+        {
+          "t": "5/3",
+          "ok": false,
+          "m": "inverted_ratio"
+        },
+        {
+          "t": "3/4",
+          "ok": false,
+          "m": "used_tan_instead"
+        },
+        {
+          "t": "4/5",
+          "ok": false,
+          "m": "used_adjacent_side"
+        }
+      ],
+      "explain": {
+        "en": "sin(theta) = opposite / hypotenuse = 3/5.",
+        "ur": "sin θ = مقابل / وتر = 3/5۔"
+      }
+    },
+    {
+      "id": "tri2",
+      "topic": "trig_basics",
+      "difficulty": 1,
+      "q": {
+        "en": "What is tan 45 degrees?",
+        "ur": "tan 45° کی قیمت کیا ہے؟"
+      },
+      "options": [
+        {
+          "t": "1",
+          "ok": true
+        },
+        {
+          "t": "1/2",
+          "ok": false,
+          "m": "confused_with_sin30"
+        },
+        {
+          "t": "sqrt(2)/2",
+          "ok": false,
+          "m": "confused_with_sin45"
+        },
+        {
+          "t": "sqrt(3)",
+          "ok": false,
+          "m": "confused_with_tan60"
+        }
+      ],
+      "explain": {
+        "en": "At 45 degrees the opposite and adjacent sides are equal, so tan 45 = 1.",
+        "ur": "45° پر مقابل اور ملحقہ اضلاع برابر ہوتے ہیں، اس لیے tan 45° = 1۔"
+      }
+    },
+    {
+      "id": "tri3",
+      "topic": "trig_basics",
+      "difficulty": 3,
+      "q": {
+        "en": "A 10 m ladder leans against a wall at 60 degrees to the ground. How high up the wall does it reach (approximately)?",
+        "ur": "10 میٹر لمبی سیڑھی دیوار سے ٹکی ہے اور زمین سے 60° کا زاویہ بناتی ہے۔ وہ دیوار پر تقریباً کتنی اونچائی تک پہنچتی ہے؟"
+      },
+      "options": [
+        {
+          "t": "8.66 m",
+          "ok": true
+        },
+        {
+          "t": "5 m",
+          "ok": false,
+          "m": "swapped_sin_and_cos"
+        },
+        {
+          "t": "17.3 m",
+          "ok": false,
+          "m": "used_tan_instead"
+        },
+        {
+          "t": "10 m",
+          "ok": false,
+          "m": "ignored_the_angle"
+        }
+      ],
+      "explain": {
+        "en": "Height is opposite the angle and the ladder is the hypotenuse: 10 x sin 60 = 10 x 0.866 = 8.66 m.",
+        "ur": "اونچائی زاویے کے مقابل ہے اور سیڑھی وتر ہے: 10 × sin 60° = 10 × 0.866 = 8.66 میٹر۔"
+      }
+    },
+    {
+      "id": "cel1",
+      "topic": "cells",
+      "difficulty": 1,
+      "q": {
+        "en": "Which part of the cell controls its activities?",
+        "ur": "خلیے کا کون سا حصہ اس کی سرگرمیوں کو قابو میں رکھتا ہے؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Nucleus",
+            "ur": "مرکزہ"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "Cell wall",
+            "ur": "خلوی دیوار"
+          },
+          "ok": false,
+          "m": "confused_structure_function"
+        },
+        {
+          "t": {
+            "en": "Vacuole",
+            "ur": "ریک (ویکیول)"
+          },
+          "ok": false,
+          "m": "confused_structure_function"
+        },
+        {
+          "t": {
+            "en": "Cytoplasm",
+            "ur": "خلوی مادہ"
+          },
+          "ok": false,
+          "m": "confused_structure_function"
+        }
+      ],
+      "explain": {
+        "en": "The nucleus holds the genetic material and directs the cell's activities.",
+        "ur": "مرکزہ موروثی مواد رکھتا ہے اور خلیے کی سرگرمیوں کی رہنمائی کرتا ہے۔"
+      }
+    },
+    {
+      "id": "cel2",
+      "topic": "cells",
+      "difficulty": 2,
+      "q": {
+        "en": "Which structure is found in plant cells but NOT in animal cells?",
+        "ur": "کون سا حصہ نباتاتی خلیوں میں ہوتا ہے مگر حیوانی خلیوں میں نہیں؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Chloroplast",
+            "ur": "کلوروپلاسٹ"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "Nucleus",
+            "ur": "مرکزہ"
+          },
+          "ok": false,
+          "m": "thought_nucleus_is_animal_only"
+        },
+        {
+          "t": {
+            "en": "Cell membrane",
+            "ur": "خلوی جھلی"
+          },
+          "ok": false,
+          "m": "thought_membrane_is_animal_only"
+        },
+        {
+          "t": {
+            "en": "Cytoplasm",
+            "ur": "خلوی مادہ"
+          },
+          "ok": false,
+          "m": "thought_cytoplasm_is_animal_only"
+        }
+      ],
+      "explain": {
+        "en": "Chloroplasts (and the cell wall) are found only in plant cells. Nucleus, membrane and cytoplasm are in both.",
+        "ur": "کلوروپلاسٹ (اور خلوی دیوار) صرف نباتاتی خلیوں میں ہوتے ہیں۔ مرکزہ، جھلی اور خلوی مادہ دونوں میں ہوتے ہیں۔"
+      }
+    },
+    {
+      "id": "cel3",
+      "topic": "cells",
+      "difficulty": 1,
+      "q": {
+        "en": "An amoeba is best described as:",
+        "ur": "امیبا کو بہترین طور پر کیسے بیان کیا جائے گا؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "A unicellular organism",
+            "ur": "ایک یک خلوی جاندار"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "A multicellular organism",
+            "ur": "ایک کثیر خلوی جاندار"
+          },
+          "ok": false,
+          "m": "confused_size_with_cell_count"
+        },
+        {
+          "t": {
+            "en": "A single organ",
+            "ur": "ایک عضو"
+          },
+          "ok": false,
+          "m": "confused_cell_with_organ"
+        },
+        {
+          "t": {
+            "en": "A non-living particle",
+            "ur": "ایک غیر جاندار ذرہ"
+          },
+          "ok": false,
+          "m": "thought_microbes_are_not_cells"
+        }
+      ],
+      "explain": {
+        "en": "An amoeba is a living organism made of just one cell.",
+        "ur": "امیبا ایک جاندار ہے جو صرف ایک خلیے سے بنا ہے۔"
+      }
+    },
+    {
+      "id": "frc1",
+      "topic": "force_pressure",
+      "difficulty": 1,
+      "q": {
+        "en": "What is the SI unit of force?",
+        "ur": "قوت کی SI اکائی کیا ہے؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Newton",
+            "ur": "نیوٹن"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "Pascal",
+            "ur": "پاسکل"
+          },
+          "ok": false,
+          "m": "confused_force_with_pressure"
+        },
+        {
+          "t": {
+            "en": "Joule",
+            "ur": "جول"
+          },
+          "ok": false,
+          "m": "confused_force_with_energy"
+        },
+        {
+          "t": {
+            "en": "Kilogram",
+            "ur": "کلوگرام"
+          },
+          "ok": false,
+          "m": "confused_mass_with_force"
+        }
+      ],
+      "explain": {
+        "en": "Force is measured in newtons (N). Pascal is for pressure and joule is for energy.",
+        "ur": "قوت نیوٹن (N) میں ناپی جاتی ہے۔ پاسکل دباؤ کی اور جول توانائی کی اکائی ہے۔"
+      }
+    },
+    {
+      "id": "frc2",
+      "topic": "force_pressure",
+      "difficulty": 1,
+      "q": {
+        "en": "A force of 200 N acts on an area of 2 m^2. What is the pressure?",
+        "ur": "2 m² رقبے پر 200 N کی قوت لگتی ہے۔ دباؤ کتنا ہے؟"
+      },
+      "options": [
+        {
+          "t": "100 Pa",
+          "ok": true
+        },
+        {
+          "t": "400 Pa",
+          "ok": false,
+          "m": "multiplied_instead_of_divided"
+        },
+        {
+          "t": "0.01 Pa",
+          "ok": false,
+          "m": "inverted_formula"
+        },
+        {
+          "t": "202 Pa",
+          "ok": false,
+          "m": "added_instead_of_divided"
+        }
+      ],
+      "explain": {
+        "en": "Pressure = force / area = 200 / 2 = 100 Pa.",
+        "ur": "دباؤ = قوت / رقبہ = 200 / 2 = 100 Pa۔"
+      }
+    },
+    {
+      "id": "frc3",
+      "topic": "force_pressure",
+      "difficulty": 2,
+      "q": {
+        "en": "Why does a sharp knife cut more easily than a blunt one?",
+        "ur": "تیز چاقو کند چاقو کے مقابلے میں آسانی سے کیوں کاٹتا ہے؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Its small edge area gives a larger pressure",
+            "ur": "اس کے کنارے کا رقبہ چھوٹا ہونے سے دباؤ زیادہ ہوتا ہے"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "It applies a larger force",
+            "ur": "یہ زیادہ قوت لگاتا ہے"
+          },
+          "ok": false,
+          "m": "confused_force_with_pressure"
+        },
+        {
+          "t": {
+            "en": "It is heavier",
+            "ur": "یہ زیادہ بھاری ہوتا ہے"
+          },
+          "ok": false,
+          "m": "assumed_sharp_means_heavy"
+        },
+        {
+          "t": {
+            "en": "It has no friction",
+            "ur": "اس میں رگڑ نہیں ہوتی"
+          },
+          "ok": false,
+          "m": "confused_friction_with_pressure"
+        }
+      ],
+      "explain": {
+        "en": "The same force over a smaller area gives greater pressure, so the edge pushes into the material more easily.",
+        "ur": "ایک ہی قوت چھوٹے رقبے پر زیادہ دباؤ پیدا کرتی ہے، اس لیے کنارہ مادے میں آسانی سے گھس جاتا ہے۔"
+      }
+    },
+    {
+      "id": "ato1",
+      "topic": "atomic_structure",
+      "difficulty": 1,
+      "q": {
+        "en": "The atomic number of an element is the number of:",
+        "ur": "کسی عنصر کا ایٹمی عدد کس کی تعداد ہوتا ہے؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Protons",
+            "ur": "پروٹون"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "Neutrons",
+            "ur": "نیوٹرون"
+          },
+          "ok": false,
+          "m": "confused_atomic_number_with_neutrons"
+        },
+        {
+          "t": {
+            "en": "Protons plus neutrons",
+            "ur": "پروٹون اور نیوٹرون کا مجموعہ"
+          },
+          "ok": false,
+          "m": "confused_atomic_and_mass_number"
+        },
+        {
+          "t": {
+            "en": "Outer-shell electrons",
+            "ur": "بیرونی خول کے الیکٹران"
+          },
+          "ok": false,
+          "m": "confused_with_valence_electrons"
+        }
+      ],
+      "explain": {
+        "en": "The atomic number Z equals the number of protons in the nucleus.",
+        "ur": "ایٹمی عدد Z مرکزے میں پروٹونوں کی تعداد کے برابر ہوتا ہے۔"
+      }
+    },
+    {
+      "id": "ato2",
+      "topic": "atomic_structure",
+      "difficulty": 2,
+      "q": {
+        "en": "Chlorine has atomic number 17 and mass number 35. How many neutrons does it have?",
+        "ur": "کلورین کا ایٹمی عدد 17 اور کمیتی عدد 35 ہے۔ اس میں کتنے نیوٹرون ہیں؟"
+      },
+      "options": [
+        {
+          "t": "18",
+          "ok": true
+        },
+        {
+          "t": "17",
+          "ok": false,
+          "m": "assumed_neutrons_equal_protons"
+        },
+        {
+          "t": "35",
+          "ok": false,
+          "m": "used_mass_number"
+        },
+        {
+          "t": "52",
+          "ok": false,
+          "m": "added_instead_of_subtracted"
+        }
+      ],
+      "explain": {
+        "en": "Neutrons = mass number - atomic number = 35 - 17 = 18.",
+        "ur": "نیوٹرون = کمیتی عدد − ایٹمی عدد = 35 − 17 = 18۔"
+      }
+    },
+    {
+      "id": "ato3",
+      "topic": "atomic_structure",
+      "difficulty": 2,
+      "q": {
+        "en": "What is the electron arrangement of sodium (atomic number 11)?",
+        "ur": "سوڈیم (ایٹمی عدد 11) میں الیکٹرانوں کی ترتیب کیا ہے؟"
+      },
+      "options": [
+        {
+          "t": "2, 8, 1",
+          "ok": true
+        },
+        {
+          "t": "2, 9",
+          "ok": false,
+          "m": "overfilled_second_shell"
+        },
+        {
+          "t": "8, 2, 1",
+          "ok": false,
+          "m": "wrong_shell_order"
+        },
+        {
+          "t": "11",
+          "ok": false,
+          "m": "no_shell_concept"
+        }
+      ],
+      "explain": {
+        "en": "Fill the shells in order: 2 in the first, 8 in the second, and the remaining 1 in the third.",
+        "ur": "خولوں کو ترتیب سے بھریں: پہلے میں 2، دوسرے میں 8، اور باقی 1 تیسرے میں۔"
+      }
+    },
+    {
+      "id": "ele1",
+      "topic": "electricity",
+      "difficulty": 1,
+      "q": {
+        "en": "A 12 V battery is connected across a 4 ohm resistor. What current flows?",
+        "ur": "12 وولٹ کی بیٹری 4 اوہم کے مزاحم سے جڑی ہے۔ کتنی رو بہے گی؟"
+      },
+      "options": [
+        {
+          "t": "3 A",
+          "ok": true
+        },
+        {
+          "t": "48 A",
+          "ok": false,
+          "m": "multiplied_instead_of_divided"
+        },
+        {
+          "t": "0.33 A",
+          "ok": false,
+          "m": "inverted_ohms_law"
+        },
+        {
+          "t": "8 A",
+          "ok": false,
+          "m": "subtracted_instead_of_divided"
+        }
+      ],
+      "explain": {
+        "en": "I = V / R = 12 / 4 = 3 A.",
+        "ur": "I = V / R = 12 / 4 = 3 A۔"
+      }
+    },
+    {
+      "id": "ele2",
+      "topic": "electricity",
+      "difficulty": 1,
+      "q": {
+        "en": "Two resistors of 3 ohm and 6 ohm are connected in series. What is the total resistance?",
+        "ur": "3 اوہم اور 6 اوہم کے دو مزاحم سلسلہ وار جڑے ہیں۔ کل مزاحمت کتنی ہے؟"
+      },
+      "options": [
+        {
+          "t": "9 ohm",
+          "ok": true
+        },
+        {
+          "t": "2 ohm",
+          "ok": false,
+          "m": "used_parallel_formula_for_series"
+        },
+        {
+          "t": "18 ohm",
+          "ok": false,
+          "m": "multiplied_resistances"
+        },
+        {
+          "t": "4.5 ohm",
+          "ok": false,
+          "m": "averaged_resistances"
+        }
+      ],
+      "explain": {
+        "en": "In series, resistances add: 3 + 6 = 9 ohm.",
+        "ur": "سلسلہ وار دور میں مزاحمتیں جمع ہوتی ہیں: 3 + 6 = 9 اوہم۔"
+      }
+    },
+    {
+      "id": "ele3",
+      "topic": "electricity",
+      "difficulty": 2,
+      "q": {
+        "en": "Why are household appliances connected in parallel?",
+        "ur": "گھریلو آلات متوازی کیوں جوڑے جاتے ہیں؟"
+      },
+      "options": [
+        {
+          "t": {
+            "en": "Each gets the full supply voltage and works independently",
+            "ur": "ہر ایک کو پوری سپلائی وولٹیج ملتی ہے اور وہ آزادانہ کام کرتا ہے"
+          },
+          "ok": true
+        },
+        {
+          "t": {
+            "en": "To increase the total resistance",
+            "ur": "کل مزاحمت بڑھانے کے لیے"
+          },
+          "ok": false,
+          "m": "confused_series_and_parallel"
+        },
+        {
+          "t": {
+            "en": "Because the same current must flow through all of them",
+            "ur": "کیونکہ سب میں ایک ہی رو بہنی چاہیے"
+          },
+          "ok": false,
+          "m": "misapplied_series_property"
+        },
+        {
+          "t": {
+            "en": "To make each appliance use less power",
+            "ur": "تاکہ ہر آلہ کم طاقت استعمال کرے"
+          },
+          "ok": false,
+          "m": "confused_voltage_with_power"
+        }
+      ],
+      "explain": {
+        "en": "In parallel every branch gets the same voltage, and one branch can be switched off without breaking the others.",
+        "ur": "متوازی دور میں ہر شاخ کو ایک ہی وولٹیج ملتی ہے اور ایک شاخ بند کرنے سے باقی متاثر نہیں ہوتیں۔"
+      }
+    }
+  ]
+}

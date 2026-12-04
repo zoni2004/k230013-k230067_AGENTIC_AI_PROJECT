@@ -1,0 +1,7 @@
+{
+  "min_dense_similarity": 0.45,
+  "min_margin": 0.03,
+  "min_query_term_coverage": 0.35,
+  "lexical_min_similarity": 0.08,
+  "lexical_min_query_term_coverage": 0.5
+}
